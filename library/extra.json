@@ -1,0 +1,4 @@
+{
+  "note": "Optional: on a web server, list extra PDFs placed in this folder here to share them without rebuilding. Same format as src/library.json.",
+  "files": []
+}
